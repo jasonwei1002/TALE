@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Weights and checkpoints (download them from the release page)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+checkpoints/
+pretrain-ckpt/
+
+# Data and generated outputs
+*.npy
+*.npz
+*.db
+*.log
+datasets/
+experiments/
+figures/
+swanlog/
+baselines/*/
+!baselines/README.md

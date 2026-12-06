@@ -1,0 +1,20 @@
+# Tested with Python 3.12 and CUDA 12.6 on one NVIDIA A100 80GB.
+torch==2.14.1
+torchvision==0.29.1
+transformers==5.20.2
+tokenizers==0.23.3
+numpy==2.5.4
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+wfdb==4.3.1
+einops==0.8.2
+pyyaml==6.0.3
+tqdm==4.70.0
+matplotlib==3.11.2
+pytz==2026.5
+swanlab==0.10.6     # experiment logging; set SWANLAB_MODE=disabled to turn it off
+optuna==5.0.0       # pretrain/optuna_hpo.py only
+# Stage 1 (ECG-JEPA/) additionally uses:
+h5py==3.16.0
+psutil==7.2.2
